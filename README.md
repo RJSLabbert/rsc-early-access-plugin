@@ -10,7 +10,7 @@
 
 ## 🔌 Why I built this
 
-I needed a way to collect early access signups for Rock Solid Code without relying on a third party email service or paid plugin. I wanted full control — signups stored in my own database, notifications straight to my inbox, and a clean admin page to manage and export the list. So I built it.
+I needed a way to collect early access signups for Rock Solid Code without relying on a third party email service or paid plugin. I wanted full control signups stored in my own database, notifications straight to my inbox, and a clean admin page to manage and export the list. So I built it.
 
 ---
 
@@ -20,7 +20,7 @@ I needed a way to collect early access signups for Rock Solid Code without relyi
 - Custom database table to store signups
 - Collects name, email, date, and IP address
 - Duplicate email detection with user feedback
-- Form feedback states — success, already signed up, invalid email
+- Form feedback states: success, already signed up, invalid email
 
 ### 📬 Email Notifications
 - Instant email notification on every new signup
@@ -28,7 +28,7 @@ I needed a way to collect early access signups for Rock Solid Code without relyi
 - Defaults to WordPress site admin email on install
 
 ### 🖥️ Admin Management
-- Dedicated admin menu page — Early Access
+- Dedicated admin menu page; Early Access
 - View all signups in a clean table
 - Delete individual signups
 - Delete all signups with confirmation prompt
@@ -40,9 +40,9 @@ I needed a way to collect early access signups for Rock Solid Code without relyi
 
 - PHP 7.4+
 - WordPress Plugin API
-- WordPress `$wpdb` — custom database table
-- `wp_mail` — email notifications
-- `dbDelta` — safe table creation and updates
+- WordPress `$wpdb` - custom database table
+- `wp_mail` - email notifications
+- `dbDelta` - safe table creation and updates
 
 ---
 
@@ -58,7 +58,7 @@ I needed a way to collect early access signups for Rock Solid Code without relyi
 
 ## 📋 Usage
 
-**Frontend form** — add this HTML to any page or template where you want the signup form:
+**Frontend form** - add this HTML to any page or template where you want the signup form:
 
 ```html
 <form method="post" action="/">
@@ -68,7 +68,7 @@ I needed a way to collect early access signups for Rock Solid Code without relyi
 </form>
 ```
 
-**Feedback states** — handle user feedback via the `rsc_signup` query parameter returned on redirect:
+**Feedback states** - handle user feedback via the `rsc_signup` query parameter returned on redirect:
 
 ```php
 if ( isset( $_GET['rsc_signup'] ) ) {
@@ -84,7 +84,7 @@ if ( isset( $_GET['rsc_signup'] ) ) {
 
 ```
 rsc-early-access/
-└── rsc-early-access.php    # Single file plugin — all logic contained
+└── rsc-early-access.php    # Single file plugin - all logic contained
 ```
 
 ---
@@ -93,7 +93,7 @@ rsc-early-access/
 
 | Version | Changes |
 |---|---|
-| v1.0.0 | Initial release — signup collection, admin management, CSV export, email notifications |
+| v1.0.0 | Initial release, signup collection, admin management, CSV export, email notifications |
 
 ---
 
